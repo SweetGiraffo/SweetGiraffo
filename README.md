@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SweetGiraffo/leetcode-studio-native"><img src="./assets/card-leetcode.svg" width="49%" alt="leetcode-studio-native" /></a>
   <a href="https://github.com/SweetGiraffo/cdc-erp-agent-android"><img src="./assets/card-cdc.svg" width="49%" alt="cdc-erp-agent-android" /></a>
+  <a href="https://github.com/SweetGiraffo/leetcode-studio-native"><img src="./assets/card-leetcode.svg" width="49%" alt="leetcode-studio-native" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SweetGiraffo/speculative-decoding-nanogpt"><img src="./assets/card-nanogpt.svg" width="49%" alt="speculative-decoding-nanogpt" /></a>
-  <a href="https://github.com/SweetGiraffo/correctiverag"><img src="./assets/card-crag.svg" width="49%" alt="correctiverag" /></a>
+  <a href="https://github.com/SweetGiraffo/Drift"><img src="./assets/card-drift.svg" width="49%" alt="Drift" /></a>
+  <a href="https://github.com/SweetGiraffo/MyFiles12"><img src="./assets/card-myfiles.svg" width="49%" alt="MyFiles12" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/SweetGiraffo/Drift"><img src="./assets/card-drift.svg" width="49%" alt="Drift and MyFiles12" /></a>
-  <a href="https://github.com/SweetGiraffo/steam-game-recommender"><img src="./assets/card-steam.svg" width="49%" alt="steam-game-recommender" /></a>
+  <a href="https://github.com/SweetGiraffo/InkPad"><img src="./assets/card-inkpad.svg" width="49%" alt="InkPad" /></a>
+  <a href="https://github.com/SweetGiraffo/livelab-exam-platform"><img src="./assets/card-livelab.svg" width="49%" alt="livelab-exam-platform" /></a>
 </p>
 
 <br />

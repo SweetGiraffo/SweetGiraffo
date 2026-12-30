@@ -9,30 +9,26 @@
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .st { animation: stPulse 2.8s 1.2s ease-in-out infinite; }
+      .st { animation: stPulse 2.8s 1.6s ease-in-out infinite; }
       @keyframes stPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
     </style>
   </defs>
   <rect x="0.75" y="0.75" width="458.5" height="154.5" rx="18" fill="url(#cb)" stroke="#27272a" stroke-width="1.5"/>
   <rect x="1" y="1" width="458" height="154" rx="18" fill="url(#cg)"/>
 
-  <!-- Top accent indicator -->
   <circle cx="28" cy="34" r="5" fill="#c084fc"/>
-  <text x="42" y="39" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">correctiverag</text>
+  <text x="42" y="39" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">InkPad</text>
 
-  <!-- Corner 0-star pill -->
   <g class="st" transform="translate(382, 20)">
     <rect width="58" height="26" rx="13" fill="#18181d" stroke="#facc15" stroke-opacity="0.35"/>
     <path d="M16,8 L17.9,11.9 L22.2,12.5 L19.1,15.5 L19.8,19.8 L16,17.7 L12.2,19.8 L12.9,15.5 L9.8,12.5 L14.1,11.9 Z" fill="#facc15"/>
     <text x="34" y="17.5" fill="#fde047" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">0</text>
   </g>
 
-  <!-- Witty copy -->
-  <text x="26" y="76" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="14">RAG that checks its homework before</text>
-  <text x="26" y="96" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="14">lying to your face with full confidence.</text>
+  <text x="26" y="76" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="14">Tablet note-taking Android app.</text>
+  <text x="26" y="96" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="14">Built for writing fast without lag or bloat.</text>
 
-  <!-- Bottom stack line -->
   <line x1="26" y1="118" x2="434" y2="118" stroke="#1e1e24" stroke-width="1"/>
-  <text x="26" y="138" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">LangGraph  ·  Qdrant</text>
+  <text x="26" y="138" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Kotlin  ·  Android</text>
   <text x="434" y="138" text-anchor="end" fill="#c084fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">open -&gt;</text>
 </svg>
