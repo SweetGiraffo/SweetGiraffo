@@ -1,26 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 96" width="920" height="96">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 218" width="940" height="218">
   <defs>
+    <linearGradient id="sb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111115"/>
+      <stop offset="100%" stop-color="#08080a"/>
+    </linearGradient>
     <style>
-      .hopeful {
-        animation: nudge 2.8s ease-in-out infinite;
-      }
-      @keyframes nudge {
-        0%, 100% { transform: scaleX(0.03); }
-        50% { transform: scaleX(0.08); }
-      }
-      .shimmer {
-        animation: blinkDot 1.4s steps(2, start) infinite;
-      }
-      @keyframes blinkDot {
-        to { opacity: 0.25; }
-      }
+      .bar-hopeful { animation: nudge 2.6s ease-in-out infinite; transform-origin: 34px 72px; }
+      .b1 { animation: grow1 1.6s ease-out both; transform-origin: 250px 134px; }
+      .b2 { animation: grow2 1.8s ease-out both; transform-origin: 250px 162px; }
+      .b3 { animation: grow3 2.0s ease-out both; transform-origin: 250px 190px; }
+      .tw { animation: tw 2.2s ease-in-out infinite; }
+      @keyframes nudge { 0%, 100% { transform: scaleX(0.015); } 50% { transform: scaleX(0.06); } }
+      @keyframes grow1 { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes grow2 { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes grow3 { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes tw { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
     </style>
   </defs>
-  <rect width="920" height="96" rx="16" fill="#0d0d10" stroke="#27272a" stroke-width="1.5"/>
-  <text x="30" y="36" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">ROAD TO 1 GITHUB STAR</text>
-  <text x="890" y="36" text-anchor="end" fill="#fde047" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">0 / 1  (0.00%)</text>
-  <rect x="30" y="50" width="860" height="14" rx="7" fill="#18181b"/>
-  <rect class="hopeful" x="30" y="50" width="860" height="14" rx="7" fill="#dc2626" style="transform-origin: 30px 57px;"/>
-  <text x="30" y="83" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ETA: heat death of the universe  (or whenever someone clicks the button by mistake)</text>
-  <circle class="shimmer" cx="884" cy="79" r="3.5" fill="#facc15"/>
+  <rect x="0.75" y="0.75" width="938.5" height="216.5" rx="20" fill="url(#sb)" stroke="#27272a" stroke-width="1.5"/>
+
+  <text x="34" y="42" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="0.8">ROAD TO 1 GITHUB STAR</text>
+  <text x="906" y="42" text-anchor="end" fill="#fde047" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">0 / 1  (0.00%)</text>
+
+  <!-- Hopeful progress bar -->
+  <rect x="34" y="58" width="872" height="16" rx="8" fill="#18181d"/>
+  <rect class="bar-hopeful" x="34" y="58" width="872" height="16" rx="8" fill="#dc2626"/>
+
+  <text x="34" y="96" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">ETA: heat death of the universe  (or one bot misclicking the star button)</text>
+  <circle class="tw" cx="900" cy="92" r="4" fill="#facc15"/>
+
+  <line x1="34" y1="114" x2="906" y2="114" stroke="#1e1e24" stroke-width="1"/>
+
+  <!-- Deadpan breakdown bars -->
+  <text x="34" y="140" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Light mode retaliation</text>
+  <rect x="250" y="128" width="580" height="11" rx="5.5" fill="#18181d"/>
+  <rect class="b1" x="250" y="128" width="210" height="11" rx="5.5" fill="#ef4444"/>
+  <text x="906" y="140" text-anchor="end" fill="#ff8787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">36%</text>
+
+  <text x="34" y="168" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Too underground for Earth</text>
+  <rect x="250" y="156" width="580" height="11" rx="5.5" fill="#18181d"/>
+  <rect class="b2" x="250" y="156" width="168" height="11" rx="5.5" fill="#a855f7"/>
+  <text x="906" y="168" text-anchor="end" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">29%</text>
+
+  <text x="34" y="196" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Happy with 1/1 users</text>
+  <rect x="250" y="184" width="580" height="11" rx="5.5" fill="#18181d"/>
+  <rect class="b3" x="250" y="184" width="580" height="11" rx="5.5" fill="#4ade80"/>
+  <text x="906" y="196" text-anchor="end" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">100%</text>
 </svg>
