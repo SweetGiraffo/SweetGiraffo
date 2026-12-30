@@ -1,94 +1,56 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Vaibhav Choudhary — LLM Inference, Multimodal RAG &amp; Systems" width="100%" />
+  <img src="./assets/header.svg" alt="SWEETGIRAFFO(1) — Lord Giraffo Manual" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://giraffosportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-giraffosportfolio.netlify.app-7aa2f7?style=for-the-badge&logo=googlechrome&logoColor=0f111a" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/SweetGiraffo?tab=repositories">
-    <img src="https://img.shields.io/badge/Public_Repos-22-bb9af7?style=for-the-badge&logo=github&logoColor=0f111a" alt="Repositories" />
-  </a>
-  <a href="https://github.com/SweetGiraffo/leetcode-studio-native/releases/latest">
-    <img src="https://img.shields.io/badge/Latest_Release-LeetCode_Studio_Native-9ece6a?style=for-the-badge&logo=windows&logoColor=0f111a" alt="Latest Release" />
-  </a>
-</p>
+```text
+NAME
+    SweetGiraffo — rebuilds things that felt 12ms too slow
 
----
+SYNOPSIS
+    git clone <repo> && refuse-electron --pitch-black --no-sleep
 
-### What I Build
+DESCRIPTION
+    Writes native Android and Windows apps when a website asks for an OTP
+    one too many times. Also teaches small neural networks to do things
+    larger neural networks were already charging money for.
 
-I enjoy writing things from scratch—**LLM inference engines**, **multimodal RAG pipelines**, **C++ search engines**, and **zero-bloat native desktop apps**.
+    No waving hand emoji. No snake eating commits. No stats card telling
+    you I wrote 42% Python. You have eyes.
+```
 
----
+### `SHIPPED OBJECTS`
 
-### Projects
+| Repo | What actually happened | Stack |
+| --- | --- | --- |
+| [`cdc-erp-agent-android`](https://github.com/SweetGiraffo/cdc-erp-agent-android) | Logging into ERP with an OTP forty times a week felt personal. Now it's a 1.5 MB Android app. | Kotlin, Compose |
+| [`leetcode-studio-native`](https://github.com/SweetGiraffo/leetcode-studio-native) | Native Windows LeetCode client. Zero Electron. Zero Chromium. Maximum stubbornness. | C#, WPF, SQLite |
+| [`Drift`](https://github.com/SweetGiraffo/Drift) & [`MyFiles12`](https://github.com/SweetGiraffo/MyFiles12) | A browser and a file manager, both dark enough to survive staring at at 4 AM. | Java, Android |
+| [`speculative-decoding-nanogpt`](https://github.com/SweetGiraffo/speculative-decoding-nanogpt) | Taught a 1M model to finish a 10.8M model's sentences. Like a very impatient intern. | PyTorch |
+| [`correctiverag`](https://github.com/SweetGiraffo/correctiverag) | RAG, except it double-checks before confidently lying to your face. | LangGraph, Qdrant |
+| [`steam-game-recommender`](https://github.com/SweetGiraffo/steam-game-recommender) | Processed 200K Steam logs just to confirm you will still replay the same 3 games. | ALS, TF-IDF, FastAPI |
+| [`livelab-exam-platform`](https://github.com/SweetGiraffo/livelab-exam-platform) | Sandboxed coding exam platform built to survive 70+ students smashing submit simultaneously. | Flask, SQLite |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SweetGiraffo/speculative-decoding-nanogpt">Speculative Decoding NanoGPT</a></h4>
-      <p>Built a <b>10.8M</b> decoder-only Transformer (9L, 272d, 10K BPE) from scratch on TinyStories (2.04 val loss in 3K iters). Distilled a <b>1.0M</b> draft model via KL-divergence with fused SDPA, KV-cache rollback &amp; Leviathan rejection sampling — <b>~60% acceptance, 1.24x mean / 1.5x peak speedup</b>.</p>
-      <img src="https://img.shields.io/badge/PyTorch-9ece6a?style=flat-square&logo=pytorch&logoColor=0f111a" alt="PyTorch" />
-      <img src="https://img.shields.io/badge/Speculative_Decoding-24283b?style=flat-square" alt="Speculative Decoding" />
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SweetGiraffo/correctiverag">Chimera: Cross-Modal KG RAG (CRAG)</a></h4>
-      <p>Multimodal CRAG unifying text, PDF, image &amp; audio into cross-modal entity graphs (<b>NetworkX &amp; Qdrant</b>) via PyMuPDF, Faster-Whisper &amp; VLMs (&gt;0.9 semantic linking). Uses a <b>LangGraph</b> relevance-grading state machine &amp; <b>Personalized PageRank</b> for multi-hop retrieval.</p>
-      <img src="https://img.shields.io/badge/LangGraph-bb9af7?style=flat-square" alt="LangGraph" />
-      <img src="https://img.shields.io/badge/Qdrant-24283b?style=flat-square" alt="Qdrant" />
-      <img src="https://img.shields.io/badge/FastAPI-24283b?style=flat-square" alt="FastAPI" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SweetGiraffo/information-theoretic-context-pruning-rag">Information-Theoretic Context Pruning</a></h4>
-      <p>Bi-encoder context pruning pipeline countering <i>Lost-in-the-Middle</i> and cutting TTFT latency. Formulated a <b>PMI + token cross-entropy</b> semantic density filter compressing retrieved context payloads by <b>60%–75%</b> while preserving factual grounding.</p>
-      <img src="https://img.shields.io/badge/RAG-7aa2f7?style=flat-square" alt="RAG" />
-      <img src="https://img.shields.io/badge/Information_Theory-24283b?style=flat-square" alt="Information Theory" />
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SweetGiraffo/steam-game-recommender">Steam Game Recommender</a></h4>
-      <p>Hybrid recommender on <b>200K+ Steam logs</b> combining Implicit ALS matrix factorization with TF-IDF content matching &amp; log-scaled confidence weights. Late fusion expanded catalog coverage from <b>27.7% to 43.4%</b>, served via FastAPI &amp; Streamlit.</p>
-      <img src="https://img.shields.io/badge/Implicit_ALS-e0af68?style=flat-square" alt="Implicit ALS" />
-      <img src="https://img.shields.io/badge/FastAPI-24283b?style=flat-square" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Streamlit-24283b?style=flat-square" alt="Streamlit" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SweetGiraffo/livelab-exam-platform">LiveLab: Online Coding Exam Platform</a></h4>
-      <p>Full-stack proctored exam portal (<b>Flask, SQLite, Waitress</b>) serving <b>70+ concurrent users</b> with UUID-isolated R execution sandboxes, memory/timeout limits, and deterministic submission staggering (<code>roll % 70 * 350ms</code>) verified via Locust.</p>
-      <img src="https://img.shields.io/badge/Flask-2ac3de?style=flat-square" alt="Flask" />
-      <img src="https://img.shields.io/badge/SQLite-24283b?style=flat-square" alt="SQLite" />
-      <img src="https://img.shields.io/badge/Locust-24283b?style=flat-square" alt="Locust" />
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/SweetGiraffo/leetcode-studio-native">LeetCode Studio Native</a></h4>
-      <p>100% native Windows LeetCode client with <b>AvalonEdit</b> (<code>.xshd</code> syntax highlighting, block surround, shortcuts), <b>FlowDocument</b> rendering, 11 themes, virtualized 3,000+ problem table &amp; SQLite cache. Zero WebView2 or Electron.</p>
-      <img src="https://img.shields.io/badge/C%23_%2F_.NET_8-7aa2f7?style=flat-square&logo=dotnet&logoColor=0f111a" alt="C# .NET" />
-      <img src="https://img.shields.io/badge/WPF-24283b?style=flat-square" alt="WPF" />
-    </td>
-  </tr>
-</table>
+### `KNOWN BUGS`
 
----
+- Allergic to light mode. Will patch it out of someone else's app before fixing a typo.
+- Will spend 3 days automating a task that takes 45 seconds.
+- Treats anything above 10 MB as a personal insult.
+- `sleep(8h)` — deprecated since 2024, marked `WON'T FIX`.
 
-### Skills & Stack
+### `EXIT STATUS`
 
-| Area | Tools & Technologies |
-|---|---|
-| **Languages** | `Python` · `C++` · `SQL` · `C#` · `TypeScript` |
-| **GenAI & LLM** | `Transformers` · `KV-Caching` · `Speculative Decoding` · `Knowledge Distillation` · `Multi-Agent Systems` · `CRAG` |
-| **Retrieval & RAG** | `LangGraph` · `Sentence-Transformers` · `FAISS` · `Qdrant` · `NetworkX` · `Personalized PageRank` |
-| **Frameworks** | `PyTorch` · `Hugging Face` · `Scikit-Learn` · `Faster-Whisper` |
-| **Backend & Systems** | `FastAPI` · `Flask` · `Waitress` · `Streamlit` · `SQLite` · `WPF / .NET 8` |
+```text
+0    it compiled and looks suspiciously good on AMOLED
+1    forgot to turn off battery optimization on Samsung
+2    minor annoyance escalated into a complete rewrite in Kotlin
+```
 
----
+### `SEE ALSO`
 
-### GitHub Activity
+- [Portfolio](https://giraffosportfolio.netlify.app/)
+- [CDC ERP Agent](https://cdc-erp-agent.pages.dev)
+- [All 31 repositories](https://github.com/SweetGiraffo?tab=repositories)
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SweetGiraffo&show_icons=true&hide_border=true&bg_color=13141f&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5&ring_color=7aa2f7" alt="SweetGiraffo's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SweetGiraffo&layout=compact&hide_border=true&bg_color=13141f&title_color=7aa2f7&text_color=c0caf5" alt="Top Languages" />
-</p>
+```text
+Lord Giraffo                    2026-12-31                    SWEETGIRAFFO(1)
+```
