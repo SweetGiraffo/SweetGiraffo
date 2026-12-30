@@ -21,6 +21,10 @@
   <a href="https://github.com/SweetGiraffo/livelab-exam-platform"><img src="./assets/card-livelab.svg" width="49%" alt="livelab-exam-platform" /></a>
 </p>
 
+<p align="center">
+  <img src="./assets/snake.svg" alt="Animated contribution snake eating green squares" width="100%" />
+</p>
+
 <br />
 
 <p align="center">
