@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 96" width="920" height="96">
+  <defs>
+    <style>
+      .hopeful {
+        animation: nudge 2.8s ease-in-out infinite;
+      }
+      @keyframes nudge {
+        0%, 100% { transform: scaleX(0.03); }
+        50% { transform: scaleX(0.08); }
+      }
+      .shimmer {
+        animation: blinkDot 1.4s steps(2, start) infinite;
+      }
+      @keyframes blinkDot {
+        to { opacity: 0.25; }
+      }
+    </style>
+  </defs>
+  <rect width="920" height="96" rx="16" fill="#0d0d10" stroke="#27272a" stroke-width="1.5"/>
+  <text x="30" y="36" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">ROAD TO 1 GITHUB STAR</text>
+  <text x="890" y="36" text-anchor="end" fill="#fde047" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">0 / 1  (0.00%)</text>
+  <rect x="30" y="50" width="860" height="14" rx="7" fill="#18181b"/>
+  <rect class="hopeful" x="30" y="50" width="860" height="14" rx="7" fill="#dc2626" style="transform-origin: 30px 57px;"/>
+  <text x="30" y="83" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">ETA: heat death of the universe  (or whenever someone clicks the button by mistake)</text>
+  <circle class="shimmer" cx="884" cy="79" r="3.5" fill="#facc15"/>
+</svg>

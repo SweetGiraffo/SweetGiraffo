@@ -1,97 +1,178 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b0b0f"/>
       <stop offset="55%" stop-color="#060608"/>
-      <stop offset="100%" stop-color="#0d0507"/>
+      <stop offset="100%" stop-color="#0e0507"/>
     </linearGradient>
-    <radialGradient id="glowRed" cx="82%" cy="32%" r="48%">
-      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.34"/>
-      <stop offset="55%" stop-color="#7f1d1d" stop-opacity="0.10"/>
+    <radialGradient id="glowRed" cx="82%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#7f1d1d" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowLeft" cx="14%" cy="85%" r="42%">
-      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="72%" stop-color="#f4f4f5"/>
+      <stop offset="68%" stop-color="#f4f4f5"/>
       <stop offset="100%" stop-color="#ff6b6b"/>
     </linearGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#dc2626" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#ef4444" stop-opacity="0.9"/>
-      <stop offset="70%" stop-color="#dc2626" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#ff6b6b" stop-opacity="1"/>
       <stop offset="100%" stop-color="#dc2626" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.038" stroke-width="1"/>
     </pattern>
     <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="340" rx="22"/>
+      <rect x="0" y="0" width="1200" height="360" rx="22"/>
     </clipPath>
+    <style>
+      .float-g {
+        animation: floatGiraffe 5.5s ease-in-out infinite;
+        transform-origin: 1025px 175px;
+      }
+      .spin-ring {
+        animation: spinSlow 24s linear infinite;
+        transform-origin: 145px 128px;
+      }
+      .pulse-glow {
+        animation: pulseGlow 4.5s ease-in-out infinite;
+      }
+      .blink {
+        animation: blinkCursor 1.1s steps(2, start) infinite;
+      }
+      .twinkle {
+        animation: twinkleStar 2.6s ease-in-out infinite;
+        transform-origin: 26px 26px;
+      }
+      .scan {
+        animation: scanLine 3.6s ease-in-out infinite;
+      }
+      .enter-1 {
+        animation: fadeSlide 0.8s ease-out both;
+      }
+      .enter-2 {
+        animation: fadeSlide 0.8s 0.15s ease-out both;
+      }
+      .enter-3 {
+        animation: fadeSlide 0.8s 0.3s ease-out both;
+      }
+      .dot-live {
+        animation: dotPulse 2s ease-in-out infinite;
+      }
+      @keyframes floatGiraffe {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-9px); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      @keyframes blinkCursor {
+        to { opacity: 0; }
+      }
+      @keyframes twinkleStar {
+        0%, 100% { opacity: 0.45; transform: scale(0.95); }
+        50% { opacity: 1; transform: scale(1.18); }
+      }
+      @keyframes scanLine {
+        0% { transform: translateX(-380px); }
+        100% { transform: translateX(1200px); }
+      }
+      @keyframes fadeSlide {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <!-- Base dark backdrop -->
-    <rect width="1200" height="340" fill="url(#bgGrad)"/>
-    <rect width="1200" height="340" fill="url(#grid)"/>
-    <rect width="1200" height="340" fill="url(#glowRed)"/>
-    <rect width="1200" height="340" fill="url(#glowLeft)"/>
+    <!-- Base -->
+    <rect width="1200" height="360" fill="url(#bgGrad)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect class="pulse-glow" width="1200" height="360" fill="url(#glowRed)"/>
+    <rect width="1200" height="360" fill="url(#glowLeft)"/>
 
     <!-- Top chrome bar -->
-    <rect x="0" y="0" width="1200" height="44" fill="#121216" fill-opacity="0.88"/>
+    <rect x="0" y="0" width="1200" height="44" fill="#121216" fill-opacity="0.9"/>
     <line x1="0" y1="44" x2="1200" y2="44" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
     <circle cx="28" cy="22" r="5.5" fill="#ef4444"/>
     <circle cx="48" cy="22" r="5.5" fill="#52525b"/>
     <circle cx="68" cy="22" r="5.5" fill="#3f3f46"/>
-    <text x="600" y="27" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="0.6">~/sweetgiraffo — zsh — definitely not procrastinating</text>
-    <text x="1170" y="27" text-anchor="end" fill="#52525b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">v2026.12</text>
+    <text x="600" y="27" text-anchor="middle" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="0.5">~/sweetgiraffo — zsh — definitely not procrastinating</text>
+    <circle class="dot-live" cx="1102" cy="22" r="4" fill="#4ade80"/>
+    <text x="1114" y="27" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">0 stars</text>
 
-    <!-- Minimal geometric giraffe emblem on right -->
-    <g transform="translate(880, 62)" opacity="0.95">
-      <circle cx="145" cy="128" r="108" fill="none" stroke="#ef4444" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 8"/>
-      <circle cx="145" cy="128" r="82" fill="#dc2626" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
-      <!-- Sleek abstract giraffe neck & head -->
-      <path d="M112,216 L124,132 L134,82 L128,58 L138,66 L148,54 L148,68 L178,78 C184,81 186,88 182,94 C178,99 170,99 162,97 L152,95 L154,136 L168,216 Z"
-            fill="#141418" stroke="#f4f4f5" stroke-opacity="0.88" stroke-width="2" stroke-linejoin="round"/>
-      <!-- Subtle crimson spots -->
-      <rect x="132" y="114" width="11" height="9" rx="3" fill="#dc2626"/>
-      <rect x="128" y="140" width="13" height="10" rx="3" fill="#ef4444" fill-opacity="0.8"/>
-      <rect x="139" y="166" width="12" height="11" rx="3" fill="#dc2626" fill-opacity="0.7"/>
-      <rect x="123" y="184" width="10" height="9" rx="3" fill="#ef4444" fill-opacity="0.55"/>
-      <!-- Tiny eye dot -->
-      <circle cx="158" cy="82" r="2.6" fill="#ffffff"/>
-      <!-- Small crown chevron (Lord Giraffo nod) -->
-      <path d="M126,46 L133,36 L140,43 L147,34 L154,46" fill="none" stroke="#ff6b6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Animated crowned giraffe emblem on right -->
+    <g class="float-g">
+      <g transform="translate(880, 66)">
+        <circle class="spin-ring" cx="145" cy="128" r="108" fill="none" stroke="#ef4444" stroke-opacity="0.32" stroke-width="1.6" stroke-dasharray="8 10"/>
+        <circle cx="145" cy="128" r="82" fill="#dc2626" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1"/>
+        <!-- Giraffe neck & head -->
+        <path d="M112,214 L124,132 L134,82 L128,58 L138,66 L148,54 L148,68 L178,78 C184,81 186,88 182,94 C178,99 170,99 162,97 L152,95 L154,136 L168,214 Z"
+              fill="#141418" stroke="#f4f4f5" stroke-opacity="0.9" stroke-width="2" stroke-linejoin="round"/>
+        <rect x="132" y="114" width="11" height="9" rx="3" fill="#dc2626"/>
+        <rect x="128" y="140" width="13" height="10" rx="3" fill="#ef4444" fill-opacity="0.85"/>
+        <rect x="139" y="166" width="12" height="11" rx="3" fill="#dc2626" fill-opacity="0.72"/>
+        <rect x="123" y="184" width="10" height="9" rx="3" fill="#ef4444" fill-opacity="0.55"/>
+        <circle cx="158" cy="82" r="2.6" fill="#ffffff"/>
+        <!-- Crown -->
+        <path d="M126,46 L133,36 L140,43 L147,34 L154,46" fill="none" stroke="#ff6b6b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
     </g>
 
-    <!-- Left main headline -->
-    <text x="64" y="128" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.5">SweetGiraffo</text>
-    <text x="68" y="168" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">professional over-engineer  ·  allergic to electron</text>
-    <text x="68" y="196" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">“works on my machine, and honestly that should be enough.”</text>
+    <!-- Floating sad-funny star badge -->
+    <g transform="translate(836, 78)">
+      <rect x="0" y="0" width="150" height="52" rx="14" fill="#141418" fill-opacity="0.94" stroke="#ffffff" stroke-opacity="0.14"/>
+      <g class="twinkle">
+        <path d="M26,15 L29,22.2 L36.8,22.8 L30.8,27.9 L32.7,35.6 L26,31.4 L19.3,35.6 L21.2,27.9 L15.2,22.8 L23,22.2 Z" fill="#facc15"/>
+      </g>
+      <text x="48" y="25" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700">0 stars</text>
+      <text x="48" y="41" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">waiting on #1</text>
+    </g>
 
-    <!-- Clean deadpan pills -->
-    <g transform="translate(68, 224)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
-      <rect x="0" y="0" width="150" height="32" rx="16" fill="#2a0d0f" stroke="#dc2626" stroke-opacity="0.6"/>
+    <!-- Main headline -->
+    <g class="enter-1">
+      <text x="64" y="132" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif" font-size="68" font-weight="800" letter-spacing="-2.5">SweetGiraffo</text>
+    </g>
+    <g class="enter-2">
+      <text x="68" y="172" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">professional over-engineer  ·  allergic to electron</text>
+      <text x="68" y="202" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">“31 public repos. 0 stars. honestly impressive consistency.”</text>
+    </g>
+
+    <!-- Pills -->
+    <g class="enter-3" transform="translate(68, 232)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
+      <rect x="0" y="0" width="150" height="32" rx="16" fill="#2a0d0f" stroke="#dc2626" stroke-opacity="0.65"/>
       <text x="75" y="21" text-anchor="middle" fill="#ff8787">0 KB of Electron</text>
 
-      <rect x="164" y="0" width="166" height="32" rx="16" fill="#16161b" stroke="#ffffff" stroke-opacity="0.14"/>
-      <text x="247" y="21" text-anchor="middle" fill="#e4e4e7">light mode: banned</text>
+      <rect x="164" y="0" width="218" height="32" rx="16" fill="#16161b" stroke="#facc15" stroke-opacity="0.35"/>
+      <text x="273" y="21" text-anchor="middle" fill="#fde047">0 stars (limited edition)</text>
 
-      <rect x="344" y="0" width="214" height="32" rx="16" fill="#16161b" stroke="#ffffff" stroke-opacity="0.14"/>
-      <text x="451" y="21" text-anchor="middle" fill="#e4e4e7">will rewrite in native</text>
+      <rect x="396" y="0" width="170" height="32" rx="16" fill="#16161b" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="481" y="21" text-anchor="middle" fill="#e4e4e7">light mode: banned</text>
     </g>
 
-    <!-- Bottom diagnostic ticker -->
-    <line x1="0" y1="292" x2="1200" y2="292" stroke="url(#accentLine)" stroke-width="1"/>
-    <rect x="0" y="293" width="1200" height="47" fill="#09090b" fill-opacity="0.9"/>
-    <text x="68" y="321" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">$ make coffee &amp;&amp; ship-it</text>
-    <text x="600" y="321" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">warnings: 42 (ignored)</text>
-    <text x="1132" y="321" text-anchor="end" fill="#ff7b7b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">errors: 0 (suspicious)</text>
+    <!-- Animated bottom divider scanline -->
+    <line x1="0" y1="312" x2="1200" y2="312" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    <rect class="scan" x="0" y="311" width="380" height="2" fill="url(#scanGrad)"/>
+    <rect x="0" y="313" width="1200" height="47" fill="#09090b" fill-opacity="0.92"/>
+    <text x="68" y="341" fill="#4ade80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">$ make coffee &amp;&amp; ship-it</text>
+    <rect class="blink" x="268" y="328" width="8" height="16" fill="#4ade80"/>
+    <text x="600" y="341" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">warnings: 42 (ignored)</text>
+    <text x="1132" y="341" text-anchor="end" fill="#ff7b7b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">errors: 0 (suspicious)</text>
   </g>
 
-  <!-- Crisp outer border -->
-  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="21.5" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
 </svg>
